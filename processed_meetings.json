@@ -635,5 +635,12 @@
     "iso_date": "2026-12-01",
     "doc_type": "Agenda",
     "output_file": "briefings/2026-12-01_Agenda_Agenda__12012026-1140_packet=true.md"
+  },
+  "2026-12-15_Agenda_Agenda__12152026-1149": {
+    "url": "https://www.southmilwaukee.gov/AgendaCenter/ViewFile/Agenda/_12152026-1149",
+    "title": "Common Council Agenda - Agenda",
+    "iso_date": "2026-12-15",
+    "doc_type": "Agenda",
+    "output_file": "briefings/2026-12-15_Agenda_Agenda__12152026-1149.md"
   }
 }
