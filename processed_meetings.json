@@ -642,5 +642,12 @@
     "iso_date": "2026-12-15",
     "doc_type": "Agenda",
     "output_file": "briefings/2026-12-15_Agenda_Agenda__12152026-1149.md"
+  },
+  "2026-11-17_Minutes_Minutes__11172026-1138": {
+    "url": "https://www.southmilwaukee.gov/AgendaCenter/ViewFile/Minutes/_11172026-1138",
+    "title": "Common Council Minutes - ",
+    "iso_date": "2026-11-17",
+    "doc_type": "Minutes",
+    "output_file": "briefings/2026-11-17_Minutes_Minutes__11172026-1138.md"
   }
 }
